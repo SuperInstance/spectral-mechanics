@@ -4,4 +4,11 @@ name = "spectral-mechanics"
 version = "0.1.0"
 edition = "2024"
 
+description = "Graph spectral theory meets Hamiltonian mechanics: nodes are masses, edges are springs, Laplacian is the kinetic operator"
+repository = "https://github.com/SuperInstance/spectral-mechanics"
+homepage = "https://github.com/SuperInstance/spectral-mechanics"
+documentation = "https://docs.rs/spectral-mechanics"
+readme = "README.md"
+keywords = ["spectral", "mechanics", "mathematics", "rust"]
+categories = ["mathematics", "science"]
 [dependencies]
